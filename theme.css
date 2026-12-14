@@ -91,7 +91,6 @@
 
     /* Form elements */
     --background-modifier-form-field: #f8f4fa; /* Example: Searching forms */
-    --background-modifier-form-field-highlighted: #e3ceee; /* The variable assignment has not been confirmed; default: #e3ceee */
 
     /* Focus */
     --background-modifier-border-focus: #228b66; /* Used for: the boundaries of the shapes in focus; default: #228b66 */
@@ -248,7 +247,6 @@
 .theme-light {
     --input-shadow: 0 0 0 1px rgba(166, 142, 179, 0.55);
     --input-shadow-hover: 0 0 0 1px rgba(34, 139, 102, 0.35);
-    --input-shadow-focus: 0 0 0 2px rgba(34, 139, 102, 0.45);
     --search-result-background: rgba(34, 139, 102, 0.10);
 }
 
@@ -272,14 +270,13 @@
     --modal-background: #f3ebf7;
     --modal-border-color: #b993cf;
     --prompt-border-color: #b993cf;
-    --tooltip-bg: #d5b7e6;
-    --tooltip-text-color: #3a1c4c;
+    --tooltip-background: var(--background-modifier-message);
+    --tooltip-color: #3a1c4c;
 }
 
 /* Search highlighting */
 .theme-light {
     --text-highlight-bg: rgba(34, 139, 102, 0.20);
-    --text-highlight-bg-active: rgba(34, 139, 102, 0.34);
 }
 
 /* Quotes and separators */
@@ -359,7 +356,6 @@
 
     /* Form fields */
     --background-modifier-form-field: #151B26;
-    --background-modifier-form-field-highlighted: rgba(77, 166, 255, 0.12);
 
     /* Focus */
     --background-modifier-border-focus: #4DA6FF;
@@ -436,7 +432,6 @@
     /* Search & input fields */
     --input-shadow: 0 0 0 1px rgba(48, 70, 94, 0.55);
     --input-shadow-hover: 0 0 0 1px rgba(77, 166, 255, 0.35);
-    --input-shadow-focus: 0 0 0 2px rgba(77, 166, 255, 0.45);
 
     --search-result-background: rgba(77, 166, 255, 0.10);
 }
@@ -478,14 +473,13 @@
 
     --prompt-border-color: #30465E;
 
-    --tooltip-bg: #263244;
-    --tooltip-text-color: #DCE8F5;
+    --tooltip-background: var(--background-modifier-message);
+    --tooltip-color: #DCE8F5;
 }
 
 .theme-dark {
     /* Search matches in editor */
     --text-highlight-bg: rgba(77, 166, 255, 0.20);
-    --text-highlight-bg-active: rgba(120, 188, 255, 0.34);
 }
 
 .theme-dark {
