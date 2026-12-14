@@ -74,8 +74,8 @@
     /* Links */
     --link-color: #228b66; /* Used for: links in notes (editor and view mode); default: #228b66 */
     --link-color-hover: #124b37; /* Used for: Link highlighting when hovering the mouse cursor over them; default: #124b37 */
-    --link-external-color: #228b66; /* Used for: External links (for example, to a website) in the notes; default: #228b66 */
-    --link-external-color-hover: #124b37; /* Used for: Highlighting of external links (for example, websites) when hovering the mouse; default: #124b37 */
+    --link-external-color: var(--link-color); /* Used for: External links (for example, to a website) in the notes; default: #228b66 */
+    --link-external-color-hover: --var(--link-color-hover); /* Used for: Highlighting of external links (for example, websites) when hovering the mouse; default: #124b37 */
 
     /* Borders */
     --background-modifier-border: #228b66; /* Used for: The boundaries between the sidebars and the editor; default: #228b66 */
@@ -153,12 +153,12 @@
    ========================================================= */
 
 .theme-light {
-    --checkbox-color: #228b66; /* Used for: Completed checkboxes; default: #228b66 */
-    --checkbox-color-hover: #124b37; /* Used for: Completed checkboxes when hovering mouse cursor; default: #124b37 */
+    --checkbox-color: var(--interactive-accent); /* Used for: Completed checkboxes; default: #228b66 */
+    --checkbox-color-hover: var(--interactive-accent-hover); /* Used for: Completed checkboxes when hovering mouse cursor; default: #124b37 */
     --checkbox-border-color: #a68eb3; /* Used for: boundaries of unchecked checkboxes; default: #a68eb3 */
     --checkbox-border-color-hover: #228B66; /* */
 
-    --checklist-done-color: #7B6887;
+    --checklist-done-color: var(--text-muted);
 }
 
 /* =========================================================
@@ -181,7 +181,7 @@
     --interactive-hover: #d5b7e6;
     
     /* Caret */
-    --caret-color: #228B66;
+    --caret-color: var(--interactive-accent);
 }
 
 /* =========================================================
@@ -234,7 +234,7 @@
 
 /* Tabs */
 .theme-light {
-    --tab-text-color: #7b6887;
+    --tab-text-color: var(--text-muted);
     --tab-text-color-focused: #5a3370;
     --tab-text-color-focused-active: #3a1c4c;
     --tab-text-color-focused-active-current: #3a1c4c;
@@ -271,7 +271,7 @@
     --modal-border-color: #b993cf;
     --prompt-border-color: #b993cf;
     --tooltip-background: var(--background-modifier-message);
-    --tooltip-color: #3a1c4c;
+    --tooltip-color: var(--text-normal);
 }
 
 /* Search highlighting */
@@ -307,12 +307,12 @@
 
 /* Tables */
 .theme-light {
-    --table-background: #f3ebf7;
+    --table-background: var(--background-primary);
     --table-border-color: #b993cf;
     --table-header-background: #e3ceee;
     --table-header-background-hover: rgba(34, 139, 102, 0.12);
     --table-row-background-hover: rgba(34, 139, 102, 0.08);
-    --table-text-color: #3a1c4c;
+    --table-text-color: var(--text-normal);
     --table-header-color: #7b4e94;
 }
 
@@ -339,8 +339,8 @@
     /* Links */
     --link-color: #5EB1FF;
     --link-color-hover: #8AC8FF;
-    --link-external-color: #5EB1FF;
-    --link-external-color-hover: #8AC8FF;
+    --link-external-color: var(--link-color);
+    --link-external-color-hover: var(--link-color-hover);
 
     /* Borders */
     --background-modifier-border: #30465E;
@@ -401,24 +401,24 @@
 
 .theme-dark {
     /* Checkboxes */
-    --checkbox-color: #4DA6FF;
-    --checkbox-color-hover: #78BCFF;
+    --checkbox-color: var(--interactive-accent);
+    --checkbox-color-hover: var(--interactive-accent-hover);
 
     --checkbox-border-color: #60758A;
     --checkbox-border-color-hover: #4DA6FF;
 
-    --checklist-done-color: #91A4B8;
+    --checklist-done-color: var(--text-muted);
 }
 
 .theme-dark {
     --interactive-normal: #1B2330;
     --interactive-hover: rgba(77, 166, 255, 0.12);
-    --caret-color: #4DA6FF;
+    --caret-color: var(--interactive-accent);
 }
 
 .theme-dark {
     /* Tabs */
-    --tab-text-color: #91A4B8;
+    --tab-text-color: var(--text-muted);
     --tab-text-color-focused: #B8CCE0;
     --tab-text-color-focused-active: #DCE8F5;
     --tab-text-color-focused-active-current: #DCE8F5;
@@ -474,7 +474,7 @@
     --prompt-border-color: #30465E;
 
     --tooltip-background: var(--background-modifier-message);
-    --tooltip-color: #DCE8F5;
+    --tooltip-color: var(--text-normal);
 }
 
 .theme-dark {
@@ -513,7 +513,7 @@
 
 .theme-dark {
     /* Tables */
-    --table-background: #10141C;
+    --table-background: var(--background-primary);
     --table-border-color: #30465E;
 
     --table-header-background: #1B2330;
@@ -521,7 +521,7 @@
 
     --table-row-background-hover: rgba(77, 166, 255, 0.08);
 
-    --table-text-color: #DCE8F5;
+    --table-text-color: var(--text-normal);
     --table-header-color: #78BCFF;
 }
 
