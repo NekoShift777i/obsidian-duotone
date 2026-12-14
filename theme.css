@@ -75,7 +75,7 @@
     --link-color: #228b66; /* Used for: links in notes (editor and view mode); default: #228b66 */
     --link-color-hover: #124b37; /* Used for: Link highlighting when hovering the mouse cursor over them; default: #124b37 */
     --link-external-color: var(--link-color); /* Used for: External links (for example, to a website) in the notes; default: #228b66 */
-    --link-external-color-hover: --var(--link-color-hover); /* Used for: Highlighting of external links (for example, websites) when hovering the mouse; default: #124b37 */
+    --link-external-color-hover: var(--link-color-hover); /* Used for: Highlighting of external links (for example, websites) when hovering the mouse; default: #124b37 */
 
     /* Borders */
     --background-modifier-border: #228b66; /* Used for: The boundaries between the sidebars and the editor; default: #228b66 */
@@ -93,7 +93,7 @@
     --background-modifier-form-field: #f8f4fa; /* Example: Searching forms */
 
     /* Focus */
-    --background-modifier-border-focus: #228b66; /* Used for: the boundaries of the shapes in focus; default: #228b66 */
+    --background-modifier-border-focus: var(--interactive-accent); /* Used for: the boundaries of the shapes in focus; default: #228b66 */
 
     /* Error / success can remain Obsidian defaults for now */
 }
@@ -117,7 +117,7 @@
 
 .theme-light {
     /* Inline code */
-    --code-background: #e3ceee; /* Used for: The background of code blocks and inline code; default: #e3ceee */
+    --code-background: var(--background-primary-alt); /* Used for: The background of code blocks and inline code; default: #e3ceee */
     --code-normal: #5a3370; /* Used for: Default code text; default: #5a3370 */
 
     /* Code blocks */
@@ -141,11 +141,11 @@
     --tag-color: #5a3370; /* Used for: tag text; default: #5a3370 */
     --tag-background: #d5b7e6; /* Used for: tag background; default: #d5b7e6 */
 
-    --tag-color-hover: #3a1c4c; /* Used for: tag text when hovering with the mouse; default: #3a1c4c */
+    --tag-color-hover: var(--text-normal); /* Used for: tag text when hovering with the mouse; default: #3a1c4c */
     --tag-background-hover: #c3f0e0; /* Used for: tag background when hovering with the mouse; default: #c3f0e0 */
 
     --tag-border-color: #b993cf; /* The variable assignment has not been confirmed; default: #b993cf */
-    --tag-border-color-hover: #228b66; /* The variable assignment has not been confirmed; default: #228b66 */
+    --tag-border-color-hover: var(--interactive-accent); /* The variable assignment has not been confirmed; default: #228b66 */
 }
 
 /* =========================================================
@@ -155,8 +155,8 @@
 .theme-light {
     --checkbox-color: var(--interactive-accent); /* Used for: Completed checkboxes; default: #228b66 */
     --checkbox-color-hover: var(--interactive-accent-hover); /* Used for: Completed checkboxes when hovering mouse cursor; default: #124b37 */
-    --checkbox-border-color: #a68eb3; /* Used for: boundaries of unchecked checkboxes; default: #a68eb3 */
-    --checkbox-border-color-hover: #228B66; /* */
+    --checkbox-border-color: var(--text-faint); /* Used for: boundaries of unchecked checkboxes; default: #a68eb3 */
+    --checkbox-border-color-hover: var(--interactive-accent); /* */
 
     --checklist-done-color: var(--text-muted);
 }
@@ -201,7 +201,7 @@
 .theme-light {
     --nav-item-color: #5A3370;
     --nav-item-color-hover: #3A1C4C;
-    --nav-item-color-active: #3A1C4C;
+    --nav-item-color-active: var(--text-normal);
 
     --nav-item-background-hover: rgba(227, 206, 238, 0.27);
     --nav-item-background-active: rgba(213, 183, 230, 0.27);
@@ -236,9 +236,9 @@
 .theme-light {
     --tab-text-color: var(--text-muted);
     --tab-text-color-focused: #5a3370;
-    --tab-text-color-focused-active: #3a1c4c;
-    --tab-text-color-focused-active-current: #3a1c4c;
-    --tab-container-background: #e3ceee;
+    --tab-text-color-focused-active: var(--text-normal);
+    --tab-text-color-focused-active-current: var(--text-normal);
+    --tab-container-background: var(--background-primary-alt);
     --tab-divider-color: #b993cf;
     --tab-outline-color: #b993cf;
 }
@@ -253,7 +253,7 @@
 /* Workspace dividers */
 .theme-light {
     --divider-color: #b993cf;
-    --divider-color-hover: #228b66;
+    --divider-color-hover: var(--interactive-accent);
     --divider-width: 1px;
     --background-modifier-border-hover: rgba(34, 139, 102, 0.55);
 }
@@ -261,7 +261,7 @@
 /* Navigation and menus */
 .theme-light {
     --background-modifier-message: #e3ceee;
-    --nav-item-color-selected: #3a1c4c;
+    --nav-item-color-selected: var(--text-normal);
     --nav-item-background-selected: rgba(213, 183, 230, 0.35);
 }
 
@@ -358,7 +358,7 @@
     --background-modifier-form-field: #151B26;
 
     /* Focus */
-    --background-modifier-border-focus: #4DA6FF;
+    --background-modifier-border-focus: var(--interactive-accent);
 }
 
 .theme-dark {
@@ -373,7 +373,7 @@
 
 .theme-dark {
     /* Code */
-    --code-background: #151B26;
+    --code-background: var(--background-primary-alt);
     --code-normal: #B8CCE0;
     --code-comment: #60758A;
     --code-function: #78BCFF;
@@ -392,11 +392,11 @@
     --tag-color: #78BCFF;
     --tag-background: rgba(77, 166, 255, 0.14);
 
-    --tag-color-hover: #DCE8F5;
+    --tag-color-hover: var(--text-normal);
     --tag-background-hover: rgba(77, 166, 255, 0.24);
 
     --tag-border-color: #30465E;
-    --tag-border-color-hover: #4DA6FF;
+    --tag-border-color-hover: var(--interactive-accent);
 }
 
 .theme-dark {
@@ -404,8 +404,8 @@
     --checkbox-color: var(--interactive-accent);
     --checkbox-color-hover: var(--interactive-accent-hover);
 
-    --checkbox-border-color: #60758A;
-    --checkbox-border-color-hover: #4DA6FF;
+    --checkbox-border-color: var(--text-faint);
+    --checkbox-border-color-hover: var(--interactive-accent);
 
     --checklist-done-color: var(--text-muted);
 }
@@ -420,10 +420,10 @@
     /* Tabs */
     --tab-text-color: var(--text-muted);
     --tab-text-color-focused: #B8CCE0;
-    --tab-text-color-focused-active: #DCE8F5;
-    --tab-text-color-focused-active-current: #DCE8F5;
+    --tab-text-color-focused-active: var(--text-normal);
+    --tab-text-color-focused-active-current: var(--text-normal);
 
-    --tab-container-background: #151B26;
+    --tab-container-background: var(--background-primary-alt);
     --tab-divider-color: #30465E;
     --tab-outline-color: #30465E;
 }
@@ -446,7 +446,7 @@
 .theme-dark {
     /* Workspace borders & dividers */
     --divider-color: #30465E;
-    --divider-color-hover: #4DA6FF;
+    --divider-color-hover: var(--interactive-accent);
     --divider-width: 1px;
 
     --background-modifier-border-hover: rgba(77, 166, 255, 0.55);
@@ -458,8 +458,8 @@
 
     --nav-item-color: #91A4B8;
     --nav-item-color-hover: #B8CCE0;
-    --nav-item-color-active: #DCE8F5;
-    --nav-item-color-selected: #DCE8F5;
+    --nav-item-color-active: var(--text-normal);
+    --nav-item-color-selected: var(--text-normal);
 
     --nav-item-background-hover: rgba(77, 166, 255, 0.10);
     --nav-item-background-active: rgba(77, 166, 255, 0.16);
