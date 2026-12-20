@@ -144,7 +144,7 @@
     --tag-color-hover: var(--text-normal); /* Used for: tag text when hovering with the mouse; default: #3a1c4c */
     --tag-background-hover: #c3f0e0; /* Used for: tag background when hovering with the mouse; default: #c3f0e0 */
 
-    --tag-border-color: #b993cf; /* The variable assignment has not been confirmed; default: #b993cf */
+    --tag-border-color: var(--divider-color); /* The variable assignment has not been confirmed; default: #b993cf */
     --tag-border-color-hover: var(--interactive-accent); /* The variable assignment has not been confirmed; default: #228b66 */
 }
 
@@ -214,7 +214,7 @@
    ========================================================= */
 
 .theme-light {
-    --nav-indentation-guide-color: #B993CF;
+    --nav-indentation-guide-color: var(--divider-color);
 }
 
 .theme-light {
@@ -239,8 +239,8 @@
     --tab-text-color-focused-active: var(--text-normal);
     --tab-text-color-focused-active-current: var(--text-normal);
     --tab-container-background: var(--background-primary-alt);
-    --tab-divider-color: #b993cf;
-    --tab-outline-color: #b993cf;
+    --tab-divider-color: var(--divider-color);
+    --tab-outline-color: var(--divider-color);
 }
 
 /* Search and inputs */
@@ -268,8 +268,8 @@
 /* Dialogs and tooltips */
 .theme-light {
     --modal-background: var(--background-primary);
-    --modal-border-color: #b993cf;
-    --prompt-border-color: #b993cf;
+    --modal-border-color: var(--divider-color);
+    --prompt-border-color: var(--divider-color);
     --tooltip-background: var(--background-modifier-message);
     --tooltip-color: var(--text-normal);
 }
@@ -285,7 +285,7 @@
     --blockquote-border-color: #228b66;
     --blockquote-color: #5a3370;
     --blockquote-background-color: rgba(34, 139, 102, 0.06);
-    --hr-color: #b993cf;
+    --hr-color: var(--divider-color);
 }
 
 /* Lists */
@@ -309,7 +309,7 @@
 /* Tables */
 .theme-light {
     --table-background: var(--background-primary);
-    --table-border-color: #b993cf;
+    --table-border-color: var(--divider-color);
     --table-header-background: var(--background-primary-alt);
     --table-header-background-hover: rgba(34, 139, 102, 0.12);
     --table-row-background-hover: rgba(34, 139, 102, 0.08);
@@ -396,7 +396,7 @@
     --tag-color-hover: var(--text-normal);
     --tag-background-hover: rgba(77, 166, 255, 0.24);
 
-    --tag-border-color: #30465E;
+    --tag-border-color: var(--background-modifier-border);
     --tag-border-color-hover: var(--interactive-accent);
 }
 
@@ -425,8 +425,8 @@
     --tab-text-color-focused-active-current: var(--text-normal);
 
     --tab-container-background: var(--background-primary-alt);
-    --tab-divider-color: #30465E;
-    --tab-outline-color: #30465E;
+    --tab-divider-color: var(--divider-color);
+    --tab-outline-color: var(--divider-color);
 }
 
 .theme-dark {
@@ -446,7 +446,7 @@
 
 .theme-dark {
     /* Workspace borders & dividers */
-    --divider-color: #30465E;
+    --divider-color: var(--background-modifier-border);
     --divider-color-hover: var(--interactive-accent);
     --divider-width: 1px;
 
@@ -470,9 +470,9 @@
 .theme-dark {
     /* Modal windows & tooltips */
     --modal-background: var(--background-primary-alt);
-    --modal-border-color: #30465E;
+    --modal-border-color: var(--background-modifier-border);
 
-    --prompt-border-color: #30465E;
+    --prompt-border-color: var(--background-modifier-border);
 
     --tooltip-background: var(--background-modifier-message);
     --tooltip-color: var(--text-normal);
@@ -490,7 +490,7 @@
     --blockquote-color: #B8CCE0;
     --blockquote-background-color: rgba(77, 166, 255, 0.06);
 
-    --hr-color: #30465E;
+    --hr-color: var(--divider-color);
 }
 
 .theme-dark {
@@ -516,7 +516,7 @@
 .theme-dark {
     /* Tables */
     --table-background: var(--background-primary);
-    --table-border-color: #30465E;
+    --table-border-color: var(--background-modifier-border);
 
     --table-header-background: var(--background-secondary);
     --table-header-background-hover: rgba(77, 166, 255, 0.12);
