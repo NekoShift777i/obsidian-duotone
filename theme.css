@@ -104,7 +104,7 @@
 
 .theme-light {
     --h1-color: #7b4e94; /* Used for: First‑level heading; default: #7b4e94 */
-    --h2-color: #228b66; /* Used for: Second‑level heading; default: #228b66 */
+    --h2-color: var(--interactive-accent); /* Used for: Second‑level heading; default: #228b66 */
     --h3-color: #9b6eb5; /* Used for: Third‑level heading; default: #9b6eb5 */
     --h4-color: var(--text-normal); /* Used for: Fourth‑level heading; default: #3a1c4c */
     --h5-color: var(--text-muted); /* Used for: Level5 heading; default: #7b6887 */
@@ -124,7 +124,7 @@
     --code-comment: var(--text-muted); /* Used for: code comments; default: #7b6887 */
     --code-function: #7b4e94; /* Used for: Function names; default: #7b4e94 */
     --code-important: #5a3370; /* Used for: important code elements; default: #5a3370 */
-    --code-keyword: #228b66; /* Used for: code Keywords; default: #228b66 */
+    --code-keyword: var(--interactive-accent); /* Used for: code Keywords; default: #228b66 */
     --code-operator: #7b4e94; /* Used for: code operators; default: #7b4e94 */
     --code-property: #5a3370; /* Used for: code properties; default: #5a3370 */
     --code-punctuation: var(--text-muted); /* Used for: code punctuation; default: #7b6887 */
@@ -282,7 +282,7 @@
 
 /* Quotes and separators */
 .theme-light {
-    --blockquote-border-color: #228b66;
+    --blockquote-border-color: var(--interactive-accent);
     --blockquote-color: #5a3370;
     --blockquote-background-color: rgba(34, 139, 102, 0.06);
     --hr-color: var(--divider-color);
@@ -291,7 +291,7 @@
 /* Lists */
 .theme-light {
     --list-marker-color: var(--text-faint);
-    --list-marker-color-hover: #228b66;
+    --list-marker-color-hover: var(--interactive-accent);
     --list-marker-color-collapsed: #7b4e94;
 }
 
@@ -338,13 +338,13 @@
     --interactive-accent-hover: #78BCFF;
 
     /* Links */
-    --link-color: #5EB1FF;
-    --link-color-hover: #8AC8FF;
+    --link-color: var(--interactive-accent);
+    --link-color-hover: var(--interactive-accent-hover);
     --link-external-color: var(--link-color);
     --link-external-color-hover: var(--link-color-hover);
 
     /* Borders */
-    --background-modifier-border: #30465E;
+    --background-modifier-border: var(--interactive-accent);
 }
 
 .theme-dark {
