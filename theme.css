@@ -276,7 +276,8 @@
 
 /* Search highlighting */
 .theme-light {
-    --text-highlight-bg: rgba(34, 139, 102, 0.20);
+    --highlight-background: rgba(34, 139, 102, 0.20);
+    --text-highlight-bg: var(--highlight-background);
 }
 
 /* Quotes and separators */
@@ -479,7 +480,8 @@
 
 .theme-dark {
     /* Search matches in editor */
-    --text-highlight-bg: rgba(77, 166, 255, 0.20);
+    --highlight-background: rgba(77, 166, 255, 0.20);
+    --text-highlight-bg: var(--highlight-background);
 }
 
 .theme-dark {
