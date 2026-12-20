@@ -86,8 +86,8 @@
     --text-selection: rgba(195, 240, 224, 0.65); /* Used for: Highlighting text in the editor and other places */
 
     /* Hover / interactive surfaces */
-    --background-modifier-hover: #e3ceee; /* Example: Menu buttons with icons */
-    --background-modifier-active-hover: #d5b7e6; /* Example: Menu buttons with icons */
+    --background-modifier-hover: var(--background-primary-alt); /* Example: Menu buttons with icons */
+    --background-modifier-active-hover: var(--background-secondary); /* Example: Menu buttons with icons */
 
     /* Form elements */
     --background-modifier-form-field: #f8f4fa; /* Example: Searching forms */
@@ -177,8 +177,8 @@
 
 .theme-light {
     /* Buttons */
-    --interactive-normal: #E3CEEE;
-    --interactive-hover: #d5b7e6;
+    --interactive-normal: var(--background-primary-alt);
+    --interactive-hover: var(--background-secondary);
     
     /* Caret */
     --caret-color: var(--interactive-accent);
@@ -260,14 +260,14 @@
 
 /* Navigation and menus */
 .theme-light {
-    --background-modifier-message: #e3ceee;
+    --background-modifier-message: var(--background-primary-alt);
     --nav-item-color-selected: var(--text-normal);
     --nav-item-background-selected: rgba(213, 183, 230, 0.35);
 }
 
 /* Dialogs and tooltips */
 .theme-light {
-    --modal-background: #f3ebf7;
+    --modal-background: var(--background-primary);
     --modal-border-color: #b993cf;
     --prompt-border-color: #b993cf;
     --tooltip-background: var(--background-modifier-message);
@@ -310,7 +310,7 @@
 .theme-light {
     --table-background: var(--background-primary);
     --table-border-color: #b993cf;
-    --table-header-background: #e3ceee;
+    --table-header-background: var(--background-primary-alt);
     --table-header-background-hover: rgba(34, 139, 102, 0.12);
     --table-row-background-hover: rgba(34, 139, 102, 0.08);
     --table-text-color: var(--text-normal);
@@ -356,7 +356,7 @@
     --background-modifier-active-hover: rgba(77, 166, 255, 0.35);
 
     /* Form fields */
-    --background-modifier-form-field: #151B26;
+    --background-modifier-form-field: var(--background-primary-alt);
 
     /* Focus */
     --background-modifier-border-focus: var(--interactive-accent);
@@ -412,7 +412,7 @@
 }
 
 .theme-dark {
-    --interactive-normal: #1B2330;
+    --interactive-normal: var(--background-secondary);
     --interactive-hover: rgba(77, 166, 255, 0.12);
     --caret-color: var(--interactive-accent);
 }
@@ -455,7 +455,7 @@
 
 .theme-dark {
     /* Menu's */
-    --background-modifier-message: #1B2330;
+    --background-modifier-message: var(--background-secondary);
 
     --nav-item-color: #91A4B8;
     --nav-item-color-hover: #B8CCE0;
@@ -469,7 +469,7 @@
 
 .theme-dark {
     /* Modal windows & tooltips */
-    --modal-background: #151B26;
+    --modal-background: var(--background-primary-alt);
     --modal-border-color: #30465E;
 
     --prompt-border-color: #30465E;
@@ -518,7 +518,7 @@
     --table-background: var(--background-primary);
     --table-border-color: #30465E;
 
-    --table-header-background: #1B2330;
+    --table-header-background: var(--background-secondary);
     --table-header-background-hover: rgba(77, 166, 255, 0.12);
 
     --table-row-background-hover: rgba(77, 166, 255, 0.08);
