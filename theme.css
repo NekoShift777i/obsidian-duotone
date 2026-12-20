@@ -72,8 +72,8 @@
     --interactive-accent-hover: #124b37; /* The variable assignment has not been confirmed; default: #124b37 */ 
 
     /* Links */
-    --link-color: #228b66; /* Used for: links in notes (editor and view mode); default: #228b66 */
-    --link-color-hover: #124b37; /* Used for: Link highlighting when hovering the mouse cursor over them; default: #124b37 */
+    --link-color: var(--interactive-accent); /* Used for: links in notes (editor and view mode); default: #228b66 */
+    --link-color-hover: var(--interactive-accent-hover); /* Used for: Link highlighting when hovering the mouse cursor over them; default: #124b37 */
     --link-external-color: var(--link-color); /* Used for: External links (for example, to a website) in the notes; default: #228b66 */
     --link-external-color-hover: var(--link-color-hover); /* Used for: Highlighting of external links (for example, websites) when hovering the mouse; default: #124b37 */
 
@@ -338,13 +338,13 @@
     --interactive-accent-hover: #78BCFF;
 
     /* Links */
-    --link-color: var(--interactive-accent);
-    --link-color-hover: var(--interactive-accent-hover);
+    --link-color: #5eb1ff;
+    --link-color-hover: #8ac8ff;
     --link-external-color: var(--link-color);
     --link-external-color-hover: var(--link-color-hover);
 
     /* Borders */
-    --background-modifier-border: var(--interactive-accent);
+    --background-modifier-border: #30465e;
 }
 
 .theme-dark {
@@ -365,7 +365,7 @@
 .theme-dark {
     /* Headings */
     --h1-color: #78BCFF;
-    --h2-color: #4DA6FF;
+    --h2-color: var(--interactive-accent);
     --h3-color: #6F9FD1;
     --h4-color: var(--text-normal);
     --h5-color: var(--text-muted);
@@ -379,7 +379,7 @@
     --code-comment: var(--text-faint);
     --code-function: #78BCFF;
     --code-important: #DCE8F5;
-    --code-keyword: #4DA6FF;
+    --code-keyword: var(--interactive-accent);
     --code-operator: #91A4B8;
     --code-property: #6F9FD1;
     --code-punctuation: #607F9F;
@@ -486,7 +486,7 @@
 
 .theme-dark {
     /* Blockquotes & horizontal rules */
-    --blockquote-border-color: #4DA6FF;
+    --blockquote-border-color: var(--interactive-accent);
     --blockquote-color: #B8CCE0;
     --blockquote-background-color: rgba(77, 166, 255, 0.06);
 
@@ -496,7 +496,7 @@
 .theme-dark {
     /* Lists */
     --list-marker-color: #607F9F;
-    --list-marker-color-hover: #4DA6FF;
+    --list-marker-color-hover: var(--interactive-accent);
     --list-marker-color-collapsed: #78BCFF;
 }
 
