@@ -83,11 +83,11 @@ Duotone is currently distributed through GitHub and is not yet available in the 
 
 ## Compatibility
 
-- Declared minimum Obsidian version: `1.2.0`.
+- Minimum Obsidian version: `1.15.1`.
 - Light and dark modes.
 - Reading view and Live Preview.
 
-Compatibility with older Obsidian versions has not yet been fully verified.
+Compatibility with earlier Obsidian versions is not guaranteed. Users of older versions can use Duotone `1.0.0`.
 
 ## Project status
 
