@@ -78,7 +78,7 @@
     --link-external-color-hover: var(--link-color-hover); /* Used for: Highlighting of external links (for example, websites) when hovering the mouse; default: #124b37 */
 
     /* Borders */
-    --background-modifier-border: #228b66; /* Used for: The boundaries between the sidebars and the editor; default: #228b66 */
+    --background-modifier-border: var(--interactive-accent); /* Used for: The boundaries between the sidebars and the editor; default: #228b66 */
 }
 
 .theme-light {
