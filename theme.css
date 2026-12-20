@@ -106,8 +106,8 @@
     --h1-color: #7b4e94; /* Used for: First‑level heading; default: #7b4e94 */
     --h2-color: #228b66; /* Used for: Second‑level heading; default: #228b66 */
     --h3-color: #9b6eb5; /* Used for: Third‑level heading; default: #9b6eb5 */
-    --h4-color: #3a1c4c; /* Used for: Fourth‑level heading; default: #3a1c4c */
-    --h5-color: #7b6887; /* Used for: Level5 heading; default: #7b6887 */
+    --h4-color: var(--text-normal); /* Used for: Fourth‑level heading; default: #3a1c4c */
+    --h5-color: var(--text-muted); /* Used for: Level5 heading; default: #7b6887 */
     --h6-color: #5a3370; /* Used for: Level6 heading; default: #5a3370 */
 }
 
@@ -121,13 +121,13 @@
     --code-normal: #5a3370; /* Used for: Default code text; default: #5a3370 */
 
     /* Code blocks */
-    --code-comment: #7b6887; /* Used for: code comments; default: #7b6887 */
+    --code-comment: var(--text-muted); /* Used for: code comments; default: #7b6887 */
     --code-function: #7b4e94; /* Used for: Function names; default: #7b4e94 */
     --code-important: #5a3370; /* Used for: important code elements; default: #5a3370 */
     --code-keyword: #228b66; /* Used for: code Keywords; default: #228b66 */
     --code-operator: #7b4e94; /* Used for: code operators; default: #7b4e94 */
     --code-property: #5a3370; /* Used for: code properties; default: #5a3370 */
-    --code-punctuation: #7b6887; /* Used for: code punctuation; default: #7b6887 */
+    --code-punctuation: var(--text-muted); /* Used for: code punctuation; default: #7b6887 */
     --code-string: #227a5c; /* Used for: code strings; default: #227a5c */
     --code-tag: #7b4e94; /* Used for: code tags; default: #7b4e94 */
     --code-value: #228b66; /* Used for: code values; default: #228b66 */
@@ -168,7 +168,7 @@
 .theme-light {
     --callout-border-width: 1px;
     --callout-border-opacity: 0.35;
-    --callout-title-color: #3A1C4C;
+    --callout-title-color: var(--text-normal);
 }
 
 /* =========================================================
@@ -200,7 +200,7 @@
 
 .theme-light {
     --nav-item-color: #5A3370;
-    --nav-item-color-hover: #3A1C4C;
+    --nav-item-color-hover: var(--text-normal);
     --nav-item-color-active: var(--text-normal);
 
     --nav-item-background-hover: rgba(227, 206, 238, 0.27);
@@ -290,14 +290,14 @@
 
 /* Lists */
 .theme-light {
-    --list-marker-color: #a68eb3;
+    --list-marker-color: var(--text-faint);
     --list-marker-color-hover: #228b66;
     --list-marker-color-collapsed: #7b4e94;
 }
 
 /* Internal links */
 .theme-light {
-    --link-unresolved-color: #a68eb3;
+    --link-unresolved-color: var(--text-faint);
     --link-unresolved-opacity: 0.75;
     --link-unresolved-filter: none;
     --link-unresolved-decoration-color: rgba(166, 142, 179, 0.65);
@@ -367,8 +367,8 @@
     --h1-color: #78BCFF;
     --h2-color: #4DA6FF;
     --h3-color: #6F9FD1;
-    --h4-color: #DCE8F5;
-    --h5-color: #91A4B8;
+    --h4-color: var(--text-normal);
+    --h5-color: var(--text-muted);
     --h6-color: #607F9F;
 }
 
@@ -376,7 +376,7 @@
     /* Code */
     --code-background: var(--background-primary-alt);
     --code-normal: #B8CCE0;
-    --code-comment: #60758A;
+    --code-comment: var(--text-faint);
     --code-function: #78BCFF;
     --code-important: #DCE8F5;
     --code-keyword: #4DA6FF;
@@ -457,7 +457,7 @@
     /* Menu's */
     --background-modifier-message: var(--background-secondary);
 
-    --nav-item-color: #91A4B8;
+    --nav-item-color: var(--text-muted);
     --nav-item-color-hover: #B8CCE0;
     --nav-item-color-active: var(--text-normal);
     --nav-item-color-selected: var(--text-normal);
